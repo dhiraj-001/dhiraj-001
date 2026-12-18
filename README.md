@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-🎓 B.Tech CSE (3rd Year)  
+🎓 B.Tech CSE (4th Year)  
 📡 Full Stack Developer | 📱 React Native App Developer  
 
 💻 Passionate about building intuitive front-end experiences and scalable, high-performance backend systems.  
